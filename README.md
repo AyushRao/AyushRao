@@ -31,4 +31,12 @@ I like to **multitask** across different projects — mainly **Python** and **we
 
 ---
 
+#### Support
+
+If any of my projects saved you time and you'd like to chip in:
+
+- **UPI (India):** `ayushmastagar-1@okaxis` · [One-click copy / open UPI app](https://ayushrao.github.io/Iptv-epgV2/#support)
+
+---
+
 <sub>Open to feedback, issues, and ideas — find me right here on GitHub.</sub>
