@@ -1,15 +1,14 @@
 ### Hi, I'm Ayush Rao
 
-I build small, useful things with **Python** and the **web** — mostly automation pipelines, clean single-page interfaces, and music for games I make.
+I build small, useful things with **Python** and the **web** — focused on clean automation pipelines and minimal single-page interfaces.
 
 ---
 
-#### Selected Projects
+#### Featured Project
 
 | Project | What it does | Links |
 | :--- | :--- | :--- |
 | **Iptv-epgV2** | Free, auto-updated XMLTV EPG feeds for India (JioTV Go & Open-EPG) and 28 Worldwide regions — rebuilt every 12h with zero-dependency Python & GitHub Actions. | [Website](https://ayushrao.github.io/Iptv-epgV2/) · [Repo](https://github.com/AyushRao/Iptv-epgV2) |
-| **SoundWave** | A minimal, editorial soundtrack player for original cues I compose for my own games, with timed lyrics. | [Live site](https://soundwave.freebuff.site) |
 
 ---
 
