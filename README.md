@@ -1,6 +1,14 @@
 ### Hi, I'm Ayush Rao
 
-I build small, useful things with **Python** and the **web** — focused on clean automation pipelines and minimal single-page interfaces.
+I like to **multitask** across different projects — mainly **Python** and **web making**, building practical automation tools and clean, lightweight web pages.
+
+---
+
+#### What I'm into
+
+- **Python** — automation scripts, data pipelines, and scheduled workflows
+- **Web making** — minimal, fast HTML/CSS/JS pages without unnecessary bloat
+- **Multitasking** — juggling small experiments and keeping tools auto-updated
 
 ---
 
@@ -12,7 +20,7 @@ I build small, useful things with **Python** and the **web** — focused on clea
 
 ---
 
-#### What I work with
+#### Stack
 
 ![Python](https://img.shields.io/badge/Python-007a82?style=flat-square&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-007a82?style=flat-square&logo=html5&logoColor=white)
